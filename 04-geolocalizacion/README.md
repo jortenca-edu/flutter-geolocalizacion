@@ -1,11 +1,3 @@
-
----
-
-## 8. Unidad 4: Obtener la ubicación con `geolocator`
-
-Ruta: `04-geolocalizacion/README.md`
-
-```markdown
 # 4. Obtener la ubicación con geolocator
 
 ## 4.1. Introducción
@@ -24,7 +16,7 @@ Este paquete permite:
 
 Documentación:
 
-https://pub.dev/packages/geolocator
+[https://pub.dev/packages/geolocator](https://pub.dev/packages/geolocator)
 
 ## 4.2. Instalación
 
