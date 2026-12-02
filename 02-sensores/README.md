@@ -10,7 +10,7 @@ En esta unidad utilizaremos `sensors_plus`.
 
 Documentación:
 
-https://pub.dev/packages/sensors_plus
+[https://pub.dev/packages/sensors_plus](https://pub.dev/packages/sensors_plus)
 
 ## 2.2. Principales sensores
 
