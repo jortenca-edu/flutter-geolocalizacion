@@ -68,21 +68,21 @@ Permite acceder a los sensores disponibles en el dispositivo.
 
 Documentación:
 
-https://pub.dev/packages/sensors_plus
+[https://pub.dev/packages/sensors_plus](https://pub.dev/packages/sensors_plus)
 
 **geolocator**
 Permite obtener la ubicación actual, comprobar permisos y recibir actualizaciones de posición.
 
 Documentación:
 
-https://pub.dev/packages/geolocator
+[https://pub.dev/packages/geolocator](https://pub.dev/packages/geolocator)
 
 **google_maps_flutter**
 Permite integrar mapas de Google en una aplicación Flutter.
 
 Documentación:
 
-https://pub.dev/packages/google_maps_flutter
+[https://pub.dev/packages/google_maps_flutter](https://pub.dev/packages/google_maps_flutter)
 
 ## 1.5. Crear el proyecto Flutter
 Creamos un proyecto nuevo:
