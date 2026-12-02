@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: Geolocalización en Flutter
+  structure:
+    - type: space
+      key: geolocalizacion-flutter
+      title: Geolocalización en Flutter
+      path: geolocalizacion-flutter
+      default: true
+      content:
+        directory: ./
