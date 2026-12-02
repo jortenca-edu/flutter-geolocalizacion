@@ -24,9 +24,9 @@ El método:
 Geolocator.getPositionStream()
 ```
 
-devuelve un Stream que permite recibir nuevas posiciones a medida que se producen.
+devuelve un `Stream` que permite recibir nuevas posiciones a medida que se producen.
 
-Cada evento contiene un objeto Position.
+Cada evento contiene un objeto `Position`.
 
 ## 6.3. Configurar LocationSettings
 Podemos indicar algunos parámetros de la localización.
