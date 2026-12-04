@@ -63,6 +63,7 @@ El acelerómetro, el giroscopio y el magnetómetro pueden ayudar a interpretar e
 
 ## 1.4. Paquetes de Flutter que utilizaremos
 Para trabajar con sensores y geolocalización utilizaremos tres paquetes.
+
 **sensors_plus**
 Permite acceder a los sensores disponibles en el dispositivo.
 
